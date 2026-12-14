@@ -108,7 +108,7 @@ export default function PortfolioPage() {
       id: "figgo",
       title: t.projects.items.figgo.title,
       category: t.projects.items.figgo.category,
-      image: "/assets/figgo_web.png",
+      image: "/assets/figgo_hero.png",
       url: "https://figgo-website.vercel.app/",
       tags: ["Next.Js", "Web", "Design"],
       description: t.projects.items.figgo.description,
