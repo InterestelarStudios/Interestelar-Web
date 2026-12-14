@@ -132,6 +132,19 @@ export default function PortfolioPage() {
       highlights: t.projects.items.lenneCarneiro.highlights,
       themeColor: "#DB2777",
     },
+    {
+      id: "psicologa-gesilane",
+      title: t.projects.items.gesilane.title,
+      category: t.projects.items.gesilane.category,
+      image: "/assets/geise_psi.png",
+      tags: ["NextJs"],
+      description: t.projects.items.gesilane.description,
+      longDescription: t.projects.items.gesilane.longDescription,
+      region: t.projects.items.gesilane.region,
+      platforms: t.projects.items.gesilane.platforms,
+      highlights: t.projects.items.gesilane.highlights,
+      themeColor: "#14B8A6",
+    },
   ], [t]);
 
   // Engineering Services data
@@ -257,7 +270,7 @@ export default function PortfolioPage() {
               <div className="pt-4 flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm text-gray-300">
                 <div className="flex items-center space-x-2 px-3.5 py-1.5 rounded-lg bg-white/[0.03] border border-white/10">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
-                  <span className="font-bold text-white">7+</span>
+                  <span className="font-bold text-white">8+</span>
                   <span className="text-gray-400">{t.portfolioPage.statsProjects}</span>
                 </div>
                 <div className="flex items-center space-x-2 px-3.5 py-1.5 rounded-lg bg-white/[0.03] border border-white/10">

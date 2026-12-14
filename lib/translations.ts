@@ -143,6 +143,15 @@ export interface TranslationSchema {
         platforms: string[];
         highlights: string[];
       };
+      gesilane: {
+        title: string;
+        category: string;
+        description: string;
+        longDescription: string;
+        region: string;
+        platforms: string[];
+        highlights: string[];
+      };
     };
     modal: {
       about: string;
@@ -456,6 +465,22 @@ export const translations: Record<Language, TranslationSchema> = {
             "Design refinado e sofisticado para posicionamento de marca pessoal e estilo",
             "Estrutura otimizada para captação de clientes e agendamento de mentorias",
             "Presença digital com alcance internacional atendendo Brasil e Europa",
+          ],
+        },
+        gesilane: {
+          title: "Psicologa Gesilane",
+          category: "Website Institucional & Saúde",
+          description:
+            "Website institucional da Psicologa Gesilane Mauricio com serviços de psicoterapia infantojuvenil especializada, intervenção comportamental em ABA e mediação escolar.",
+          longDescription:
+            "Desenvolvido em Next.js, o website institucional da Psicóloga Gesilane Maurício apresenta de forma acolhedora e acessível seus serviços de psicoterapia infantojuvenil especializada, intervenção comportamental em ABA e mediação escolar, facilitando o contato e o agendamento de atendimentos.",
+          region: "Brasil",
+          platforms: ["Web"],
+          highlights: [
+            "Website institucional moderno e responsivo desenvolvido em Next.js",
+            "Apresentação clara dos serviços de psicoterapia infantojuvenil, ABA e mediação escolar",
+            "Design acolhedor, acessível e otimizado para conversão e agendamentos",
+            "Alta performance e SEO estruturado para presença digital na área da saúde",
           ],
         },
       },
@@ -778,6 +803,22 @@ export const translations: Record<Language, TranslationSchema> = {
             "International digital presence serving clients across Brazil and Europe",
           ],
         },
+        gesilane: {
+          title: "Psicologa Gesilane",
+          category: "Institutional Website & Healthcare",
+          description:
+            "Institutional website for Psychologist Gesilane Mauricio featuring specialized child and adolescent psychotherapy, ABA behavioral intervention, and school mediation services.",
+          longDescription:
+            "Built with Next.js, the institutional website for Psychologist Gesilane Mauricio presents her specialized child and adolescent psychotherapy, ABA behavioral intervention, and school mediation services in a welcoming, accessible format that streamlines client inquiries and appointments.",
+          region: "Brazil",
+          platforms: ["Web"],
+          highlights: [
+            "Modern, responsive institutional website built with Next.js",
+            "Clear presentation of child & adolescent psychotherapy, ABA, and school mediation services",
+            "Welcoming, accessible design optimized for patient inquiries and scheduling",
+            "High performance and structured SEO for healthcare digital presence",
+          ],
+        },
       },
       modal: {
         about: "About the Project",
@@ -1096,6 +1137,22 @@ export const translations: Record<Language, TranslationSchema> = {
             "Diseño visual refinado y elegante para consultoría de estilo e imagen personal",
             "Estructura orientada a la captación y reserva de asesorías",
             "Presencia digital internacional para clientas en Brasil y Europa",
+          ],
+        },
+        gesilane: {
+          title: "Psicologa Gesilane",
+          category: "Sitio Web Institucional y Salud",
+          description:
+            "Sitio web institucional de la Psicóloga Gesilane Mauricio con servicios de psicoterapia infantojuvenil especializada, intervención conductual en ABA y mediación escolar.",
+          longDescription:
+            "Desarrollado con Next.js, el sitio web institucional de la Psicóloga Gesilane Mauricio presenta de forma cercana y accesible sus servicios de psicoterapia infantojuvenil especializada, intervención conductual en ABA y mediación escolar, facilitando el contacto y la reserva de consultas.",
+          region: "Brasil",
+          platforms: ["Web"],
+          highlights: [
+            "Sitio web institucional moderno y adaptable desarrollado con Next.js",
+            "Presentación clara de los servicios de psicoterapia infantojuvenil, ABA y mediación escolar",
+            "Diseño acogedor, accesible y optimizado para la captación y reserva de citas",
+            "Alto rendimiento y SEO estructurado para presencia digital en el área de la salud",
           ],
         },
       },
