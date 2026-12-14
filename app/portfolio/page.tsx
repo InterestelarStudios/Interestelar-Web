@@ -137,6 +137,7 @@ export default function PortfolioPage() {
       title: t.projects.items.gesilane.title,
       category: t.projects.items.gesilane.category,
       image: "/assets/geise_psi.png",
+      url: "https://dra-gesilane-web.vercel.app/",
       tags: ["NextJs"],
       description: t.projects.items.gesilane.description,
       longDescription: t.projects.items.gesilane.longDescription,
